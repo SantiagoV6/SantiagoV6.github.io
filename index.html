@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <style>
+    /* Base styles */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: white;
+      color: #b30000; /* Red theme */
+    }
+
+    header {
+      background-color: #b30000;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    main {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background-color: #fff0f0;
+      border: 1px solid #ffcccc;
+      border-radius: 8px;
+      padding: 20px;
+      transition: transform 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .project-title {
+      font-size: 1.2em;
+      margin-bottom: 10px;
+      color: #b30000;
+    }
+
+    .project-description {
+      font-size: 0.95em;
+      margin-bottom: 15px;
+    }
+
+    .project-links a {
+      color: #b30000;
+      text-decoration: none;
+      margin-right: 10px;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #b30000;
+      color: white;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      header, main, footer {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Your Name</h1>
+    <p>Web Developer • Designer • Creator</p>
+  </header>
+
+  <main>
+    <h2>My Projects</h2>
+    <div class="projects">
+      <!-- Project 1 -->
+      <div class="project-card">
+        <div class="project-title">Project One</div>
+        <div class="project-description">
+          A short description of your project. What it does, technologies used, etc.
+        </div>
+        <div class="project-links">
+          <a href="#">GitHub</a>
+          <a href="#">Live Demo</a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <div class="project-title">Project Two</div>
+        <div class="project-description">
+         Make sure each one highlights your skills.
+        </div>
+        <div class="project-links">
+          <a href="#">GitHub</a>
+          <a href="#">Live Demo</a>
+        </div>
+      </div>
+<div class="project-card">
+        <div class="project-title">Project Three</div>
+        <div class="project-description">
+         Make sure each one highlights your skills.
+        </div>
+        <div class="project-links">
+          <a href="project3.html">GitHub</a>
+          <a href="http://youtube.com">Live Demo</a>
+           <a href="http://youtube.com">Live Demo</a>
+        </div>
+      </div>
+<div class="project-card">
+        <div class="project-title">Project Four</div>
+        <div class="project-description">
+         Make sure each one highlights your skills.
+        </div>
+        <div class="project-links">
+          <a href="#">GitHub</a>
+          <a href="#">Live Demo</a>
+        </div>
+      </div>
+
+      <!-- Add more project cards as needed -->
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Your Name. All rights reserved.
+  </footer>
+
+</body>
+</html>
